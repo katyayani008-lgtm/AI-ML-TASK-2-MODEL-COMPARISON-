@@ -1,0 +1,49 @@
+AI/ML Task 2 – California House Price Prediction
+
+Project Description
+
+This project predicts house prices using Machine Learning techniques. It uses the California Housing Dataset and compares three regression algorithms.
+
+Technologies Used
+
+- Python
+- Google Colab
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn
+
+Machine Learning Models
+
+1. Linear Regression
+2. Ridge Regression
+3. Decision Tree Regressor
+
+Project Workflow
+
+1. Import required libraries.
+2. Load the California Housing Dataset.
+3. Perform data preprocessing.
+4. Split the dataset into training and testing data.
+5. Apply feature scaling.
+6. Train three regression models.
+7. Evaluate models using RMSE and R² Score.
+8. Compare model performance.
+9. Visualize actual and predicted house prices.
+10. Identify the best-performing model.
+
+Evaluation Metrics
+
+- RMSE: Measures prediction error. Lower values indicate better performance.
+- R² Score: Measures how well the model explains the data. Higher values indicate better performance.
+
+Expected Output
+
+- Model performance comparison table.
+- Actual vs Predicted graph.
+- RMSE and R² scores.
+- Best-performing model.
+
+Conclusion
+
+This project demonstrates feature engineering, data preprocessing, model training, and performance comparison using Machine Learning algorithms. It helps identify the most suitable regression model for California house price prediction.
